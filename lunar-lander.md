@@ -26,7 +26,7 @@
 
 ### 2.2 Dynamic Perspective
 
-As the lander approaches the lunar surface, the game automatically zooms in, providing a more detailed view of the landing site. This was a pioneering use of multiple perspectives in arcade gaming.
+As the lander approaches the lunar surface, the game automatically zooms in, providing a more detailed view of the landing site. This was a pioneering use of multiple perspectives in arcade gaming, transitioning from a wide situational view to a precision landing view.
 
 ## 3. Game Mechanics & Controls
 
@@ -71,7 +71,11 @@ Landing on narrower, more difficult-to-reach pads multiplies the base landing sc
 
 ### 5.3 Difficulty Levels
 
-The player can select from four difficulty levels (Training, Standard, Pro, and Astronaut), which affect fuel consumption, gravity, and control responsiveness. In "Astronaut" mode, the lander continues to rotate even after the button is released, requiring counter-rotation to stabilize.
+The player can select from four difficulty levels (Training, Pilot, Pro, and Astronaut), which affect fuel consumption, gravity, and control responsiveness.
+* **Training:** Stable rotation and generous landing criteria.
+* **Pilot:** Standard arcade difficulty.
+* **Pro:** Reduced fuel and tighter landing tolerances.
+* **Astronaut:** Realistic Newtonian rotation; the module continues to rotate even after the button is released, requiring counter-rotation to stabilize.
 
 ## 6. Audio & Visuals
 
@@ -89,5 +93,16 @@ The player can select from four difficulty levels (Training, Standard, Pro, and 
 ## 7. Technical Specifications
 
 * **CPU:** MOS Technology 6502 (running at ~1.5 MHz).
-* **Display:** Monochrome X-Y Vector Monitor.
-* **Hardware:** Atari 6502 Vector engine.
+* **Display:** Monochrome X-Y Vector Monitor (Quadrascan).
+* **Hardware:** Atari 6502 Vector engine (later used for Asteroids).
+
+## 8. Unique Selling Points (USPs)
+
+* **Proportional Control:** The first game to use a spring-loaded throttle lever for analog thrust control.
+* **Economic Gameplay:** Introduced the concept of buying more "lives" (fuel) mid-game by inserting additional coins.
+* **Multiple Perspectives:** Pioneered the auto-zoom feature for increased precision during final descent.
+* **Vector Graphics:** The first Atari title to utilize vector technology, allowing for crisp, high-resolution line art.
+
+## 9. Legacy
+
+Despite its moderate success (selling ~4,800 units), *Lunar Lander* is most famous for its role in the development of *Asteroids*. The popularity of *Asteroids* was so immense that Atari ceased production of *Lunar Lander* early, shipping the final 300 *Asteroids* units in *Lunar Lander* cabinets. It remains a foundational text in the space flight simulation genre.
